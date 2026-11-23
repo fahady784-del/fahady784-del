@@ -1,5 +1,5 @@
 # 💫 About Me:
-BS Software Engineering Student | Aspiring AI Engineer 🤖<br><br>Learning Data Structures & Algorithms and building my way into AI Engineering.
+BS Software Engineering Student | Aspiring AI Engineer 🤖<br>Learning Data Structures & Algorithms and building my way into AI Engineering.
 
 
 ## 🌐 Socials:
